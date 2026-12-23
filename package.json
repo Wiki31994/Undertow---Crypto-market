@@ -1,0 +1,32 @@
+{
+  "name": "undertow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal real-time crypto order flow charts, using free public Binance futures data",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node --watch-path=server --watch-path=shared server/index.ts --dev",
+    "build": "vite build",
+    "start": "node server/index.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check:volume": "node tests/live-volume-check.ts"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.4.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
